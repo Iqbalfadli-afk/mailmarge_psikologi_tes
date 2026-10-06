@@ -8,7 +8,7 @@ from sendgrid.helpers.mail import Mail
 # KONFIGURASI
 # ==========================================
 SENDGRID_API_KEY = (
-    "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"
+    "SG.2sF8TFKbUpy2E-Qq6w.PrgZkn88kldJGY90ndeY-tmfLKldPNuZcFViUFQDw6k"
 )
 SENDER_EMAIL = "panitia@puspsitni.net"
 SENDER_NAME = "Pusat Psikologi TNI"
