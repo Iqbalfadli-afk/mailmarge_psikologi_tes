@@ -8,7 +8,7 @@ from sib_api_v3_sdk.rest import ApiException
 # KONFIGURASI BREVO
 # ==========================================
 # Ganti dengan API Key Brevo Anda (biasanya diawali dengan 'xkeysib-...')
-BREVO_API_KEY = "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"
+BREVO_API_KEY = "xkeysi-97c2b1e7585ec8fe40f0544a7451cb68fbb5e03f46021f8db18d6500efcb7e-TAYldZ25rsE6jvKd"
 
 SENDER_EMAIL = "info@puspsitni.net"
 SENDER_NAME = "Pusat Psikologi TNI"
